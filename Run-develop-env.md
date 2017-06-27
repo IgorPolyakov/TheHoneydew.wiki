@@ -16,8 +16,8 @@ bundle install
 ```
 sudo su postgresql
 psql
-psql> CREATE USER manizha WITH PASSWORD 'some_user';
-psql> ALTER ROLE some_password to SUPERUSER;
+psql> CREATE USER some_user WITH PASSWORD 'some_password';
+psql> ALTER USER some_user WITH SUPERUSER;
 psql> \du
 psql> \q
 exit
