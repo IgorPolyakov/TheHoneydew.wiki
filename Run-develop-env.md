@@ -1,6 +1,6 @@
 # Install
 ```
-apt install ruby postgresql ruby-dev
+apt install ruby postgresql ruby-dev nodejs
 gem install bundle
 ```
 # Clone repo
