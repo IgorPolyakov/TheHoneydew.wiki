@@ -1,0 +1,41 @@
+# Install
+```
+apt install ruby postgresql ruby-dev
+gem install bundle
+```
+# Clone repo
+```
+git clone https://github.com/IgorPolyakov/TheHoneydew
+```
+# Get up ENV
+```
+cd ~/TheHoneydew
+bundle install
+```
+# Start up Database
+```
+sudo su postgresql
+psql
+psql> CREATE USER manizha WITH PASSWORD 'some_user';
+psql> ALTER ROLE some_password to SUPERUSER;
+psql> \du
+psql> \q
+exit
+```
+```
+cp TheHoneydew/config/database.yml.example TheHoneydew/config/database.yml
+cp TheHoneydew/config/secrets.yml.example TheHoneydew/config/secrets.yml
+``` 
+edit config, add your password TheHoneydew/config/database.yml
+
+# Start rails application
+```
+rails db:create
+rails db:migrate
+rails db:seed
+```
+
+# Start server
+```
+rails server
+```
