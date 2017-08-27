@@ -1,3 +1,14 @@
+# New user **deploy**
+```sh
+$ sudo adduser deploy
 ```
-apt install ruby postgresql ruby-dev nodejs libpq-dev
+# Install ruby
+[last ruby by - rbenv](https://github.com/rbenv/rbenv#how-rbenv-hooks-into-your-shell)
+
+```sh
+$ gem install bundler
+```
+# Install dependencies
+```
+$ sudo apt install postgresql libpq-dev
 ```
