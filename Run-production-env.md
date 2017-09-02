@@ -12,3 +12,14 @@ $ gem install bundler
 ```
 $ sudo apt install postgresql libpq-dev
 ```
+
+# Start up Database
+```
+sudo su postgres
+psql
+psql> CREATE USER deploy WITH PASSWORD 'some_password';
+psql> ALTER ROLE deploy SUPERUSER;
+psql> \du
+psql> \q
+exit
+```
