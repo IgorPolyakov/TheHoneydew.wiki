@@ -23,3 +23,15 @@ psql> \du
 psql> \q
 exit
 ```
+
+# Mina 
+```
+$ mina setup
+$ mina deploy
+```
+
+# Nginx
+
+config
+
+#SSL ?
