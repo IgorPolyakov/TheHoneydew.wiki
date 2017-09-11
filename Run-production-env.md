@@ -32,6 +32,8 @@ $ mina deploy
 
 # Nginx
 
-config
+/etc/nginx/sites-available/default
 
-#SSL ?
+
+
+# SSL ?
