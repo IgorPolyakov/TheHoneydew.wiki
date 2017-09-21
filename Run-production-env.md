@@ -2,7 +2,7 @@
 ```sh
 $ sudo adduser deploy
 ```
-# Install ruby
+# Install ruby & bundler
 [last ruby by - rbenv](https://github.com/rbenv/rbenv#how-rbenv-hooks-into-your-shell)
 
 ```sh
