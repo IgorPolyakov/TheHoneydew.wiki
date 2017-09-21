@@ -37,4 +37,6 @@ $ mina deploy
 # Configure Systemd
 ```
 $ sudo cp ~/TheHoneydew/config/aiskru.service /etc/systemd/system/aiskru.service
+$ sudo systemctl daemon-reload
+$ sudo systemctl start aiskru.service
 ```
