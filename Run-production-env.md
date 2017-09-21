@@ -34,6 +34,7 @@ $ mina deploy
 
 /etc/nginx/sites-available/default
 
-
-
-# SSL ?
+# Configure Systemd
+```
+$ sudo cp ~/TheHoneydew/config/aiskru.service /etc/systemd/system/aiskru.service
+```
