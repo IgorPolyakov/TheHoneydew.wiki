@@ -13,6 +13,7 @@ $ cd ~/TheHoneydew
 $ bundle install
 ```
 # Start up Database
+#### Create database user 
 ```
 $ sudo su postgres
 psql
@@ -22,20 +23,22 @@ psql> \du
 psql> \q
 exit
 ```
+#### Copy base config file
 ```
 $ cp TheHoneydew/config/database.yml.example TheHoneydew/config/database.yml
 $ cp TheHoneydew/config/secrets.yml.example TheHoneydew/config/secrets.yml
 ``` 
-edit config, add your password TheHoneydew/config/database.yml
+**EDIT** this config, add your password TheHoneydew/config/database.yml
 
-# Start rails application
+# Start application
+#### Create db & add migration
 ```
 rails db:create
 rails db:migrate
 rails db:seed
 ```
 
-# Start server
+#### Run developer server
 ```
 rails server
 ```
