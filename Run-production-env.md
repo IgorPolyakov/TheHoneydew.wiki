@@ -40,3 +40,9 @@ $ sudo cp ~/TheHoneydew/config/aiskru.service /etc/systemd/system/aiskru.service
 $ sudo systemctl daemon-reload
 $ sudo systemctl start aiskru.service
 ```
+### Allow the user to restart the service without entering a password
+```
+$ sudo nano /etc/sudoers
+```
+Add text `%deploy ALL=NOPASSWD: /bin/systemctl start aiskru.service`
+
