@@ -1,17 +1,38 @@
 # New user **deploy**
-```sh
+Use the `adduser` command to add a new user to your system
+```
 $ sudo adduser deploy
 ```
+Use the `usermod` command to add the user to the sudo group.
+```
+$ sudo usermod -aG sudo username
+```
+# Install dependencies
+### postgresql
+```
+$ sudo apt install postgresql libpq-dev
+```
+### create assets
+```
+$ sudo apt install nodejs
+```
+### compile ruby
+```
+$ sudo apt install libssl-dev libreadline-dev zlib1g-dev git build-essensial
+```
 # Install ruby & bundler
-[last ruby by - rbenv](https://github.com/rbenv/rbenv#how-rbenv-hooks-into-your-shell)
+```
+$ git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+$ cd ~/.rbenv && src/configure && make -C src
+$ echo 'PATH="$HOME/.rbenv/bin:$HOME/.rbenv/shims:$PATH"' >> ~/.bashrc
+$ mkdir -p "$(rbenv root)"/plugins
+$ git clone https://github.com/rbenv/ruby-build.git "$(rbenv root)"/plugins/ruby-build
+$ rbenv install 2.5.1
+$ rbenv global 2.5.1
+```
 
 ```sh
 $ gem install bundler
-```
-# Install dependencies
-```
-$ sudo apt install postgresql libpq-dev nodejs
-```
 
 # Start up Database
 ```
@@ -24,7 +45,7 @@ psql> \q
 exit
 ```
 
-# Mina 
+# Mina
 ```
 $ mina setup
 $ mina deploy
@@ -45,4 +66,3 @@ $ sudo systemctl start aiskru.service
 $ sudo nano /etc/sudoers
 ```
 Add text `%deploy ALL=NOPASSWD: /bin/systemctl start aiskru.service`
-
