@@ -20,6 +20,11 @@ $ sudo apt install nodejs
 ```
 $ sudo apt install libssl-dev libreadline-dev zlib1g-dev git build-essensial
 ```
+### nginx
+```
+$ sudo apt install nginx
+```
+
 # Install ruby & bundler
 ```
 $ git clone https://github.com/rbenv/rbenv.git ~/.rbenv
@@ -31,9 +36,9 @@ $ rbenv install 2.5.1
 $ rbenv global 2.5.1
 ```
 
-```sh
+```
 $ gem install bundler
-
+```
 # Start up Database
 ```
 sudo su postgres
@@ -44,17 +49,11 @@ psql> \du
 psql> \q
 exit
 ```
-
-# Mina
-```
-$ mina setup
-$ mina deploy
-```
-
 # Nginx
 
-/etc/nginx/sites-available/default
-
+```
+sudo nano /etc/nginx/sites-available/default
+```
 # Configure Systemd
 ```
 $ sudo cp ~/TheHoneydew/config/aiskru.service /etc/systemd/system/aiskru.service
@@ -65,4 +64,11 @@ $ sudo systemctl start aiskru.service
 ```
 $ sudo nano /etc/sudoers
 ```
-Add text `%deploy ALL=NOPASSWD: /bin/systemctl start aiskru.service`
+Add text `%deploy ALL=NOPASSWD: /bin/systemctl restart aiskru.service`
+
+
+# Mina
+```
+$ mina setup
+$ mina deploy
+```
