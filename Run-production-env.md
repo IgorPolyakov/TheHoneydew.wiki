@@ -10,7 +10,7 @@ $ gem install bundler
 ```
 # Install dependencies
 ```
-$ sudo apt install postgresql libpq-dev
+$ sudo apt install postgresql libpq-dev nodejs
 ```
 
 # Start up Database
