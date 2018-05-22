@@ -18,7 +18,7 @@ $ sudo apt install nodejs
 ```
 ### compile ruby
 ```
-$ sudo apt install libssl-dev libreadline-dev zlib1g-dev git build-essensial
+$ sudo apt install libssl-dev libreadline-dev zlib1g-dev git build-essential
 ```
 ### nginx
 ```
