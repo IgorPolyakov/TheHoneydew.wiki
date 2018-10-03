@@ -6,7 +6,7 @@ $ gem install bundle
 # Start up Database
 #### Create database user 
 ```sh
-$ sudo su postgres
+$ sudo su postgres 
 psql
 psql> CREATE USER some_user WITH PASSWORD 'some_password';
 psql> ALTER ROLE some_user SUPERUSER;
@@ -26,14 +26,14 @@ $ cd TheHoneydew
 $ bundle install
 ```
 
-#### Create masterkey
+#### Create master-key
 ```
-$ touch config/master.key
+$ echo '586f9a7191d8f27a2b691a5f685311a2' > config/master.key
 ``` 
-**EDIT** this config, add your password `config/database.yml`, and set master password to `master.key`
+change `login` & `password` in this file `config/database.yml`
 
 # Start application
-#### Create db & add migration
+#### Create database, run database migration and add initial data to database after creation
 ```sh
 rails db:create
 rails db:migrate
