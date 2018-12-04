@@ -16,6 +16,10 @@ $ sudo apt install postgresql libpq-dev
 ```
 $ sudo apt install nodejs
 ```
+### build nokogiri
+```
+$ sudo apt install libxslt-dev libxml2-dev
+```
 ### compile ruby
 ```
 $ sudo apt install libssl-dev libreadline-dev zlib1g-dev git build-essential
