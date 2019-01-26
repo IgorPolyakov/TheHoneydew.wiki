@@ -32,6 +32,13 @@ $ echo '586f9a7191d8f27a2b691a5f685311a2' > config/master.key
 ``` 
 change `login` & `password` in this file `config/database.yml`
 
+### Activated 'Ipstack'
+```sh
+$ gem 'ipstack'
+```
+create a key on https://ipstack.com/ and paste it in a `/var/lib/gems/2.5.0/gems/ipstack-0.1.1/lib/ipstack/api.rb` instead of `ENV['IPSTACK_ACCESS_KEY']`.
+
+
 # Start application
 #### Create database, run database migration and add initial data to database after creation
 ```sh
