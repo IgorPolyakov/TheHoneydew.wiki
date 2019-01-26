@@ -32,7 +32,7 @@ $ echo '586f9a7191d8f27a2b691a5f685311a2' > config/master.key
 ``` 
 change `login` & `password` in this file `config/database.yml`
 
-### Activated 'Ipstack'
+# Activated 'Ipstack'
 ```sh
 $ gem 'ipstack'
 ```
