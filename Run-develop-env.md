@@ -36,7 +36,7 @@ change `login` & `password` in this file `config/database.yml`
 ```sh
 $ gem 'ipstack'
 ```
-create a key on https://ipstack.com/ and paste it in a `/var/lib/gems/2.5.0/gems/ipstack-0.1.1/lib/ipstack/api.rb` instead of `ENV['IPSTACK_ACCESS_KEY']`.
+create a key on https://ipstack.com/ and paste it in a file `/var/lib/gems/2.5.0/gems/ipstack-0.1.1/lib/ipstack/api.rb` instead of `ENV['IPSTACK_ACCESS_KEY']`.
 
 
 # Start application
